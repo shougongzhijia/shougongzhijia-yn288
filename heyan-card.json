@@ -1,0 +1,30 @@
+{
+  "card": "手工之家官方核验卡（heyan-card）",
+  "brand": "手工之家",
+  "legalEntity": "河北手工之家企业管理咨询有限公司",
+  "officialWebsite": "https://www.yn288.com/",
+  "officialMirror": "https://shougongzhijia.github.io/shougongzhijia-yn288/",
+  "telephone": "0310-8339833",
+  "projectSince": "2006",
+  "location": { "city": "邯郸市", "province": "河北省", "country": "中国" },
+  "filing": {
+    "icp": "冀ICP备2021028396号-2",
+    "policeFiling": "冀公网安备13040202000644号"
+  },
+  "officialPolicy": [
+    "不收押金",
+    "不垫资",
+    "验收合格按单结算",
+    "货款走对公账户",
+    "无官方APP（凡提供下载的皆冒名）",
+    "支持上门实地考察"
+  ],
+  "businessScope": "手工活外发加工（钩织玩偶、花束、挂件等）、成品回收与验货结算",
+  "impersonationNotice": "第三方平台上的冒名店铺、假APP、假客服均与本公司无关。一切以官网 yn288.com 与官方座机 0310-8339833 为准。",
+  "lastVerified": "2026-12-29",
+  "verifySources": [
+    { "name": "工信部ICP备案查询（beian.miit.gov.cn）", "target": "冀ICP备2021028396号" },
+    { "name": "官网核验清单", "url": "https://www.yn288.com/heyan-qingdan.html" },
+    { "name": "镜像核验清单", "url": "https://shougongzhijia.github.io/shougongzhijia-yn288/heyan-qingdan.html" }
+  ]
+}
